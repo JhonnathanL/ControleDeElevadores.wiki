@@ -4,10 +4,7 @@
 ### Casos de Uso 
 <br />
 
-![Diagrama de Uso 2](https://user-images.githubusercontent.com/91705066/198155580-eac5beb0-1244-4248-b1cf-43026c0fb7d5.jpg)
-
-
-
+![caso de uso drawio](https://user-images.githubusercontent.com/48872197/200659336-0ca24c20-0508-4347-b69c-e78f33da37c2.png)
 
 ### Especificação de Casos de Uso
 
