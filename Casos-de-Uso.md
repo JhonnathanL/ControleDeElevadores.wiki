@@ -17,7 +17,3 @@
 ![image](https://user-images.githubusercontent.com/91705066/199310235-46af9de1-abd0-4737-9cfd-b334b2f9554d.png)
 
 
-***
-
-
-### Diagrama de Classes
