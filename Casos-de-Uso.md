@@ -1,12 +1,17 @@
 ***
 
 
-### Casos de Uso 
+# Casos de Uso 
 <br />
 
 ![caso de uso drawio](https://user-images.githubusercontent.com/48872197/200659336-0ca24c20-0508-4347-b69c-e78f33da37c2.png)
 
-### Especificação de Casos de Uso
+# Especificação de Casos de Uso
+
+## Selecionar Andar
+
+![image](https://user-images.githubusercontent.com/48872197/202008213-98f20bac-7cd4-4eff-9a42-a5c3fd725ca8.png)
+
 
 ![image](https://user-images.githubusercontent.com/91705066/199305576-ee6f7e2e-6cdc-47de-b86a-137ac7b9762e.png)
 <br /><br />
