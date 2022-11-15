@@ -8,9 +8,23 @@
 
 # Especificação de Casos de Uso
 
-## Selecionar Andar
+## Selecionar andar
 
-![image](https://user-images.githubusercontent.com/48872197/202008213-98f20bac-7cd4-4eff-9a42-a5c3fd725ca8.png)
+![image](https://user-images.githubusercontent.com/48872197/202008923-3adea890-6d7c-4746-9fa5-c8b05168a343.png)
+
+### Verifica passageiro
+
+![image](https://user-images.githubusercontent.com/48872197/202008923-3adea890-6d7c-4746-9fa5-c8b05168a343.png)
+
+## Interagir com painel de controle
+
+## Acionar alarme de incêndio
+
+## Pedir assistência
+
+## Gerenciar usuários do sistema de controle
+
+## Gerenciar elevadores
 
 
 ![image](https://user-images.githubusercontent.com/91705066/199305576-ee6f7e2e-6cdc-47de-b86a-137ac7b9762e.png)
