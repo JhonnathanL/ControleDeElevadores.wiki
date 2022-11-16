@@ -14,7 +14,7 @@
 
 ### Verifica passageiro
 
-![image](https://user-images.githubusercontent.com/48872197/202008923-3adea890-6d7c-4746-9fa5-c8b05168a343.png)
+
 
 ## Interagir com painel de controle
 
