@@ -5,7 +5,7 @@
 
 ## Selecionar andar
 
-![diagrama de sequencia - selecionar andar drawio](https://user-images.githubusercontent.com/48872197/202536153-a5093505-ed02-47f8-b9c4-a8277cab64ba.png)
+![diagrama de sequencia - selecionar andar drawio (1)](https://user-images.githubusercontent.com/48872197/202538523-361d2803-bf72-4181-98a0-8f47ef470899.png)
 
 ## Verifica passageiro
 
