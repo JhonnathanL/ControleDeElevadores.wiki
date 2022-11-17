@@ -13,6 +13,8 @@
 
 ## Interagir com painel de controle
 
+![diagrama de sequencia - interagir com painel de controle drawio](https://user-images.githubusercontent.com/48872197/202540401-4cee37b5-1fe2-409b-8a6e-c969797e1fb4.png)
+
 ## Acionar alarme de incêndio
 
 ## Pedir assistência
