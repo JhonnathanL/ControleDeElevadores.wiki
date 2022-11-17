@@ -1,6 +1,6 @@
 ***
 
-![diagrama de classes drawio (3)](https://user-images.githubusercontent.com/48872197/202541593-61d207fb-e08e-4a40-a92b-f9aa4c03d02a.png)
+![diagrama de classes drawio (4)](https://user-images.githubusercontent.com/48872197/202549580-5b5673fa-958d-4f90-97d8-b25c7c538d43.png)
 
 
 
