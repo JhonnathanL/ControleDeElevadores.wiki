@@ -4,7 +4,7 @@
 # Casos de Uso 
 <br />
 
-![caso de uso drawio](https://user-images.githubusercontent.com/48872197/200659336-0ca24c20-0508-4347-b69c-e78f33da37c2.png)
+![caso de uso drawio (1)](https://user-images.githubusercontent.com/48872197/202549798-cfd2ce3f-7f34-4c59-aa7a-b5c2beffaa99.png)
 
 # Especificação de Casos de Uso
 
