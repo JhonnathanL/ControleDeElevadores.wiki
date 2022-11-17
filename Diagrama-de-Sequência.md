@@ -14,7 +14,7 @@
 
 ## Acionar alarme de incêndio
 
-![diagrama de sequencia - acionar alarme de incendio drawio (1)](https://user-images.githubusercontent.com/48872197/202545414-c34be2a2-8e7e-4777-a61b-5c650244f35c.png)
+![diagrama de sequencia - acionar alarme de incendio drawio (2)](https://user-images.githubusercontent.com/48872197/202548833-19642d3e-215c-4509-81bd-ddbec25674fa.png)
 
 ## Pedir assistência
 
